@@ -62,7 +62,10 @@ student-info-system/
 | 文件不存在时修改 | 以写模式打开，生成空文件 | 先判断文件存在，直接提示「无法打开文件」 |
 | 统计含坏行 | 按行计数，坏行也计入 | 基于成功解析的有效记录统计 |
 
-两版的差异可用 `git diff` 直接对比：
+两版的完整差异可以直接看：
+
+- 在线查看（推荐，红绿并排）：<https://github.com/eleven-wm/student-info-system/compare/5848464...main>
+- 本地查看：
 
 ```bash
 git diff 5848464 -- main.py
