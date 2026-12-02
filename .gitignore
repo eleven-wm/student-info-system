@@ -1,0 +1,21 @@
+# 本地测试数据（运行时生成）
+students.txt
+
+# 测试用例本地维护副本：正式文档以 TEST_CASES.md 为准
+测试用例.md
+测试用例.xlsx
+~$*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+
+# 编辑器 / 系统
+.idea/
+.DS_Store
+Thumbs.db
